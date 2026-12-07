@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+
+<title>OMAR ZYRO | COLLECTION</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+--bg:#080808;
+--gold:#c9a45e;
+--gold2:#e4c783;
+--white:#f5f1e9;
+--muted:#aaa;
+--panel:#121212;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html {
+scroll-behavior:smooth;
+}
+
+body {
+background:var(--bg);
+color:var(--white);
+font-family:'Cairo',sans-serif;
+line-height:1.8;
+}
+
+a {
+text-decoration:none;
+color:inherit;
+}
+
+.wrap {
+width:min(1120px,92%);
+margin:auto;
+}
+
+/* HEADER */
+
+header {
+background:#080808ed;
+border-bottom:1px solid #ffffff18;
+position:sticky;
+top:0;
+z-index:10;
+backdrop-filter:blur(10px);
+}
+
+nav {
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 0;
+}
+
+.brand {
+font-size:23px;
+font-weight:800;
+color:var(--gold);
+letter-spacing:3px;
+direction:ltr;
+}
+
+.back {
+color:var(--muted);
+font-size:14px;
+transition:.3s;
+}
+
+.back:hover {
+color:var(--gold);
+}
+
+/* HERO */
+
+.hero {
+text-align:center;
+padding:55px 0 35px;
+}
+
+.hero small {
+color:var(--gold);
+letter-spacing:5px;
+direction:ltr;
+display:block;
+font-size:12px;
+}
+
+.hero h1 {
+font-size:clamp(30px,5vw,48px);
+margin:12px 0;
+}
+
+.hero h1 span {
+color:var(--gold);
+}
+
+.hero p {
+color:var(--muted);
+font-size:15px;
+}
+
+/* PRODUCT SECTION */
+
+.product-section {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:45px;
+align-items:center;
+padding:20px 0 70px;
+}
+
+/* IMAGE */
+
+.product-image {
+background:#fff;
+border-radius:5px;
+padding:12px;
+max-width:520px;
+width:100%;
+margin:auto;
+overflow:hidden;
+border:1px solid #c9a45e66;
+box-shadow:0 15px 50px #000;
+}
+
+.product-image img {
+width:100%;
+display:block;
+object-fit:contain;
+transition:.5s;
+}
+
+.product-image:hover img {
+transform:scale(1.025);
+}
+
+/* PRODUCT INFO */
+
+.product-info {
+padding:20px 0;
+}
+
+.product-label {
+color:var(--gold);
+letter-spacing:4px;
+font-size:12px;
+direction:ltr;
+display:block;
+}
+
+.product-info h2 {
+font-size:34px;
+margin:10px 0;
+}
+
+.product-info h2 span {
+color:var(--gold);
+}
+
+.product-description {
+color:var(--muted);
+font-size:14px;
+margin-bottom:28px;
+}
+
+/* SIZES */
+
+.size-title {
+font-size:18px;
+color:var(--gold2);
+margin-bottom:15px;
+}
+
+.sizes {
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+
+.size-option {
+background:#151515;
+border:1px solid #ffffff20;
+padding:12px;
+color:var(--white);
+font-family:inherit;
+cursor:pointer;
+transition:.3s;
+text-align:center;
+border-radius:3px;
+}
+
+.size-option:hover {
+border-color:var(--gold);
+}
+
+.size-option.active {
+background:linear-gradient(135deg,#c9a45e,#e4c783);
+color:#080808;
+border-color:var(--gold);
+}
+
+.size-option strong {
+display:block;
+font-size:19px;
+direction:ltr;
+}
+
+.size-option span {
+font-size:13px;
+font-weight:bold;
+}
+
+/* SELECTED PRICE */
+
+.price-box {
+margin-top:25px;
+padding:20px;
+background:#151515;
+border:1px solid #c9a45e55;
+text-align:center;
+}
+
+.price-box p {
+color:var(--muted);
+font-size:13px;
+}
+
+.selected-size {
+color:var(--gold2);
+font-size:20px;
+font-weight:bold;
+direction:ltr;
+}
+
+.selected-price {
+font-size:35px;
+font-weight:800;
+color:var(--gold);
+margin:5px 0;
+}
+
+.currency {
+font-size:15px;
+}
+
+/* ORDER BUTTON */
+
+.order-btn {
+display:block;
+width:100%;
+text-align:center;
+background:var(--gold);
+color:#080808;
+padding:14px;
+font-family:inherit;
+font-size:16px;
+font-weight:800;
+border:none;
+cursor:pointer;
+margin-top:18px;
+transition:.3s;
+}
+
+.order-btn:hover {
+background:var(--gold2);
+transform:translateY(-3px);
+}
+
+/* EXTRA INFO */
+
+.features {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+margin:15px 0 60px;
+}
+
+.feature {
+background:#121212;
+border:1px solid #ffffff15;
+text-align:center;
+padding:18px 8px;
+}
+
+.feature strong {
+color:var(--gold);
+display:block;
+font-size:15px;
+}
+
+.feature span {
+color:var(--muted);
+font-size:12px;
+}
+
+/* FOOTER */
+
+footer {
+border-top:1px solid #ffffff20;
+padding:25px 0;
+text-align:center;
+color:#888;
+font-size:13px;
+}
+
+footer span {
+color:var(--gold);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px) {
+
+.product-section {
+grid-template-columns:1fr;
+gap:20px;
+}
+
+.product-image {
+max-width:480px;
+}
+
+.product-info {
+max-width:600px;
+margin:auto;
+width:100%;
+}
+
+.hero {
+padding-top:40px;
+}
+
+}
+
+@media(max-width:500px) {
+
+.brand {
+font-size:18px;
+}
+
+.product-info h2 {
+font-size:28px;
+}
+
+.features {
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="wrap">
+
+<nav>
+
+<a href="index.html" class="brand">
+OMAR ZYRO
+</a>
+
+<a href="index.html" class="back">
+← العودة للرئيسية
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="wrap">
+
+<small>SCENT / IDENTITY</small>
+
+<h1>
+THE <span>ZYRO</span> COLLECTION
+</h1>
+
+<p>
+مش مجرد عطر... دي هويتك.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- PRODUCT -->
+
+<main>
+
+<div class="wrap">
+
+<section class="product-section">
+
+
+<!-- PRODUCT IMAGE -->
+
+<div class="product-image">
+
+<img src="images/zyro-products.png"
+alt="OMAR ZYRO Perfume Collection">
+
+</div>
+
+
+<!-- PRODUCT DETAILS -->
+
+<div class="product-info">
+
+<span class="product-label">
+OMAR ZYRO ORIGINAL
+</span>
+
+<h2>
+اكتشف عالم <span>ZYRO</span>
+</h2>
+
+<p class="product-description">
+
+تجربة عطرية مختلفة تجمع بين الأناقة
+والفخامة والتميز.
+
+اختار الحجم المناسب ليك واستمتع
+بتجربة تحمل هويتك الخاصة.
+
+</p>
+
+
+<!-- SIZE SELECTOR -->
+
+<h3 class="size-title">
+اختار حجم الزجاجة
+</h3>
+
+
+<div class="sizes">
+
+
+<button class="size-option active"
+onclick="selectSize(15,100,this)">
+
+<strong>15 ML</strong>
+<span>100 جنيه</span>
+
+</button>
+
+
+<button class="size-option"
+onclick="selectSize(20,150,this)">
+
+<strong>20 ML</strong>
+<span>150 جنيه</span>
+
+</button>
+
+
+<button class="size-option"
+onclick="selectSize(25,180,this)">
+
+<strong>25 ML</strong>
+<span>180 جنيه</span>
+
+</button>
+
+
+<button class="size-option"
+onclick="selectSize(30,250,this)">
+
+<strong>30 ML</strong>
+<span>250 جنيه</span>
+
+</button>
+
+
+<button class="size-option"
+onclick="selectSize(40,320,this)">
+
+<strong>40 ML</strong>
+<span>320 جنيه</span>
+
+</button>
+
+
+<button class="size-option"
+onclick="selectSize(50,390,this)">
+
+<strong>50 ML</strong>
+<span>390 جنيه</span>
+
+</button>
+
+
+<button class="size-option"
+onclick="selectSize(100,600,this)">
+
+<strong>100 ML</strong>
+<span>600 جنيه</span>
+
+</button>
+
+
+<button class="size-option"
+onclick="selectSize(200,850,this)">
+
+<strong>200 ML</strong>
+<span>850 جنيه</span>
+
+</button>
+
+
+</div>
+
+
+<!-- PRICE -->
+
+<div class="price-box">
+
+<p>الحجم المختار</p>
+
+<div class="selected-size" id="selectedSize">
+15 ML
+</div>
+
+<p>السعر النهائي</p>
+
+<div class="selected-price">
+
+<span id="selectedPrice">100</span>
+
+<span class="currency">جنيه</span>
+
+</div>
+
+</div>
+
+
+<!-- WHATSAPP -->
+
+<button class="order-btn" onclick="orderNow()">
+
+اطلب الآن عبر واتساب
+
+</button>
+
+
+</div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<div class="features">
+
+<div class="feature">
+
+<strong>ZYRO</strong>
+
+<span>هوية مختلفة</span>
+
+</div>
+
+
+<div class="feature">
+
+<strong>PREMIUM</strong>
+
+<span>تجربة مميزة</span>
+
+</div>
+
+
+<div class="feature">
+
+<strong>SCENT</strong>
+
+<span>رائحة تميزك</span>
+
+</div>
+
+</div>
+
+
+</div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+© 2026 <span>OMAR ZYRO</span>
+
+<br>
+
+SCENT / IDENTITY
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+let currentSize = 15;
+let currentPrice = 100;
+
+
+function selectSize(size,price,button) {
+
+currentSize = size;
+currentPrice = price;
+
+document.getElementById("selectedSize").textContent =
+size + " ML";
+
+document.getElementById("selectedPrice").textContent =
+price;
+
+document.querySelectorAll(".size-option").forEach(btn => {
+
+btn.classList.remove("active");
+
+});
+
+button.classList.add("active");
+
+}
+
+
+function orderNow() {
+
+let message =
+"مرحباً OMAR ZYRO، أرغب في طلب عطر بالمواصفات التالية:\n\n" +
+"الحجم: " + currentSize + " ML\n" +
+"السعر: " + currentPrice + " جنيه\n\n" +
+"من فضلكم أريد تأكيد الطلب.";
+
+let url =
+"https://wa.me/201016177257?text=" +
+encodeURIComponent(message);
+
+window.open(url,"_blank");
+
+}
+
+</script>
+
+</body>
+
+</html>
