@@ -925,6 +925,57 @@ footer{
     .hero-image img{background:#062417;}
 }
 
+/* ===== SHARED BACKGROUND FOR ALL SITE SECTIONS ===== */
+body{
+    background-color:#04170f;
+    background-image:
+        linear-gradient(rgba(3,15,10,.78),rgba(3,15,10,.82)),
+        url("./images/zyro-background.jpg");
+    background-position:center center;
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-attachment:fixed;
+}
+
+/* Let the same background show through every section */
+.experience,
+.zyro-collection,
+.contact{
+    background:transparent !important;
+}
+
+section{
+    background-color:transparent;
+}
+
+.card,
+.product,
+.zyro-collection-image,
+.zyro-size-option,
+.zyro-price-box,
+.zyro-feature{
+    background-color:rgba(5,27,18,.78);
+    backdrop-filter:blur(8px);
+}
+
+header{
+    background:rgba(3,22,14,.88);
+}
+
+footer{
+    background:rgba(2,17,9,.88);
+}
+
+/* Mobile browsers handle fixed backgrounds inconsistently */
+@media(max-width:850px){
+    body{
+        background-attachment:scroll;
+        background-position:center top;
+    }
+}
+
+/* ===== END SHARED BACKGROUND ===== */
+
 </style>
 </head>
 
@@ -995,7 +1046,7 @@ footer{
 
 <div class="hero-image">
 
-<img src="./images/omar-zyro-logo.webp" alt="OMAR ZYRO PERFUME">
+<img src="./images/category-image.jpg" alt="عطور ZYRO الرجالي">
 
 <div class="hero-caption">
 LUXURY IN EVERY DROP
@@ -1057,7 +1108,7 @@ LUXURY IN EVERY DROP
 <div class="card product">
 
 <div class="product-art">
-<img src="./images/perfume2.jpg" alt="عطور ZYRO الرجالي">
+<img src="./images/category-image.jpg" alt="عطور ZYRO الرجالي"><img src="./images/category-image.jpg" alt="عطور ZYRO الرجالي">
 </div>
 
 <div class="product-info">
@@ -1081,7 +1132,7 @@ LUXURY IN EVERY DROP
 <div class="card product">
 
 <div class="product-art">
-<img src="./images/perfume3.jpg" alt="عطور ZYRO Mix">
+<img src="./images/category-image.jpg" alt="عطور ZYRO Mix">
 </div>
 
 <div class="product-info">
@@ -1105,7 +1156,7 @@ LUXURY IN EVERY DROP
 <div class="card product">
 
 <div class="product-art">
-<img src="./images/perfume4.jpg" alt="عطور ZYRO الحريمي">
+<img src="./images/category-image.jpg" alt="عطور ZYRO الحريمي">
 </div>
 
 <div class="product-info">
@@ -1129,7 +1180,7 @@ LUXURY IN EVERY DROP
 <div class="card product">
 
 <div class="product-art">
-<img src="./images/perfume5.jpg" alt="خلطة ZYRO الخاصة">
+<img src="./images/category-image.jpg" alt="خلطة ZYRO الخاصة">
 </div>
 
 <div class="product-info">
